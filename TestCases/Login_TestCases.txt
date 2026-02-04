@@ -1,0 +1,11 @@
+Test Case ID: TC_Login_01
+Test Case Title: Verify login with valid credentials
+
+Steps:
+1. Open application
+2. Enter valid username
+3. Enter valid password
+4. Click Login button
+
+Expected Result:
+User should login successfully.
