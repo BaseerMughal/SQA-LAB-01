@@ -1,0 +1,7 @@
+GitHub supports team collaboration by allowing multiple users to work on the same
+repository with complete version history. Every change is tracked with the contributor’s
+name and time, ensuring accountability.
+
+Version control is important for Software Quality Assurance because QA artifacts such as
+test cases and defect reports change frequently. Git helps maintain traceability, prevents
+data loss, and supports professional QA workflows.
